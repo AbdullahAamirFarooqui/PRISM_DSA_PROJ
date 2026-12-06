@@ -1,0 +1,66 @@
+PRISM - Scientific Data Analyzer
+Analysis report
+============================================================
+
+1. Dataset
+   File    : weather_large.csv
+   Rows    : 20000 (loaded 20000)
+   Columns : 7
+
+2. Data quality
+   Missing cells  : 0
+   Invalid cells  : 0
+   Duplicate rows : 0
+   Completeness   : 100.00 %
+
+3. Statistics of the numeric columns
+   Temperature_C
+     count 20000   min 13.50   max 34.50   mean 24.02
+     median 24.10   q1 18.50   q3 29.40   std dev 5.85
+     mode 18.30 (168 times)
+   Humidity_Pct
+     count 20000   min 48.00   max 92.00   mean 69.94
+     median 70.00   q1 62.00   q3 78.00   std dev 9.79
+     mode 78.00 (721 times)
+   Pressure_hPa
+     count 20000   min 1006.00   max 1018.00   mean 1011.98
+     median 1012.00   q1 1009.40   q3 1014.50   std dev 3.07
+     mode 1014.20 (266 times)
+   Wind_kmh
+     count 20000   min 5.00   max 23.00   mean 13.98
+     median 13.90   q1 10.10   q3 17.90   std dev 4.60
+     mode 10.60 (182 times)
+   Rainfall_mm
+     count 20000   min 0.00   max 60.70   mean 1.42
+     median 0.00   q1 0.00   q3 0.00   std dev 4.51
+     mode 0.00 (16451 times)
+
+4. Correlation
+   Strongest pair : Temperature_C / Humidity_Pct   r = -0.955
+   Pairs with |r| >= 0.7 : 3
+
+5. Top-K
+   The 5 largest values of Temperature_C
+     1. row   196   34.5
+     2. row 17358   34.5
+     3. row 17719   34.5
+     4. row 19180   34.5
+     5. row  2753   34.4
+
+6. Index
+   Column     : Temperature_C
+   Keys       : 211
+   BST height : 34
+   Build time : 3.517 ms
+
+7. History (the last ten actions)
+   2026-12-03 14:59:44   Load file   weather_large.csv
+   2026-12-03 14:59:44   Build index   Temperature_C
+
+8. Sorting benchmark (20000 values of 'Temperature_C')
+   Algorithm        Comparisons   Time (ms)
+   Bubble sort        199990000     747.777
+   Selection sort     199990000     135.097
+   Insertion sort      98902994      51.926
+   Merge sort            244052       1.865
+   Quick sort           1222557       1.591

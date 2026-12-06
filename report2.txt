@@ -1,0 +1,66 @@
+PRISM - Scientific Data Analyzer
+Analysis report
+============================================================
+
+1. Dataset
+   File    : weather_messy.csv
+   Rows    : 365 (loaded 383)
+   Columns : 7
+
+2. Data quality
+   Missing cells  : 0
+   Invalid cells  : 0
+   Duplicate rows : 0
+   Completeness   : 100.00 %
+
+3. Statistics of the numeric columns
+   Temperature_C
+     count 365   min 17.60   max 34.40   mean 26.00
+     median 26.15   q1 21.00   q3 30.70   std dev 4.96
+     mode 26.15 (13 times)
+   Humidity_Pct
+     count 365   min 54.00   max 86.00   mean 70.09
+     median 71.00   q1 63.00   q3 77.00   std dev 8.21
+     mode 71.00 (33 times)
+   Pressure_hPa
+     count 365   min 1006.20   max 1017.90   mean 1012.00
+     median 1012.20   q1 1009.60   q3 1014.50   std dev 3.00
+     mode 1012.20 (16 times)
+   Wind_kmh
+     count 365   min 5.60   max 22.90   mean 14.11
+     median 13.70   q1 10.60   q3 17.80   std dev 4.37
+     mode 13.70 (13 times)
+   Rainfall_mm
+     count 365   min 0.00   max 49.70   mean 0.81
+     median 0.00   q1 0.00   q3 0.00   std dev 4.12
+     mode 0.00 (334 times)
+
+4. Correlation
+   Strongest pair : Temperature_C / Humidity_Pct   r = -0.928
+   Pairs with |r| >= 0.7 : 3
+
+5. Top-K
+   The 5 largest values of Temperature_C
+     1. row   203   34.4
+     2. row   182   34.1
+     3. row   181   34.1
+     4. row   199   34.1
+     5. row   179   34.0
+
+6. Index
+   Column     : Temperature_C
+   Keys       : 146
+   BST height : 25
+   Build time : 0.000 ms
+
+7. History (the last ten actions)
+   2026-12-03 22:01:42   Trim spaces   29 cell(s)
+   2026-12-03 22:12:05   Build index   Temperature_C
+   2026-12-03 22:12:48   Build index   Temperature_C
+   2026-12-03 22:19:29   Trim spaces   0 cell(s)
+   2026-12-03 22:19:29   Remove duplicates   0 row(s)
+   2026-12-03 22:19:29   Correct invalid values   26 cell(s)
+   2026-12-03 22:19:29   Build index   Temperature_C
+   2026-12-03 22:20:54   Trim spaces   0 cell(s)
+   2026-12-03 22:20:54   Fill missing values   0 cell(s)
+   2026-12-03 22:20:54   Build index   Temperature_C

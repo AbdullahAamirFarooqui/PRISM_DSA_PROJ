@@ -1,0 +1,13 @@
+Loaded weather_messy.csv (383 rows x 7 columns)
+Batch pipeline:
+  validate      3.07 ms  47 missing, 27 invalid, 18 duplicate row(s)
+  clean         10.30 ms  trimmed 33 cell(s), removed 18 row(s), filled 44 cell(s), corrected 26 cell(s)
+  index         0.05 ms  BST height 25, keys 146
+  statistics    1.81 ms  5 numeric column(s)
+  correlation   0.00 ms  strongest pair Temperature_C / Humidity_Pct r = -0.928
+  top-k         0.04 ms  top 5 of 'Temperature_C'
+  graph         0.00 ms  5 vertices, 3 edge(s), 3 component(s)
+  report        0.61 ms  written to sample_output/weather_messy_report.txt
+  total         15.93 ms
+Dataset exported to sample_output/weather_messy_cleaned.csv
+Project saved to sample_output/weather_messy.sda

@@ -1,0 +1,15 @@
+Loaded weather_large.csv (20000 rows x 7 columns)
+Batch pipeline:
+  validate      156.55 ms  0 missing, 0 invalid, 0 duplicate row(s)
+  clean         0.00 ms  nothing to clean
+  index         3.55 ms  BST height 34, keys 211
+  statistics    140.66 ms  5 numeric column(s)
+  correlation   0.00 ms  strongest pair Temperature_C / Humidity_Pct r = -0.955
+  top-k         1.61 ms  top 5 of 'Temperature_C'
+  graph         0.00 ms  5 vertices, 3 edge(s), 3 component(s)
+  report        941.70 ms  written to docs/logs/benchmark_large_report.txt
+  total         1244.17 ms
+
+real	0m1.420s
+user	0m1.408s
+sys	0m0.012s

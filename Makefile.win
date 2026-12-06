@@ -1,0 +1,61 @@
+# Project: Project2
+# Makefile created by Embarcadero Dev-C++ 6.3
+
+CPP      = g++.exe
+CC       = gcc.exe
+WINDRES  = windres.exe
+OBJ      = src/UI/ConsoleApp.o src/FileSystem/CSVWriter.o src/FileSystem/ProjectFile.o src/FileSystem/ReportGenerator.o src/Data/CSVReader.o src/Data/DataCleaner.o src/Data/Dataset.o src/Data/DataValidator.o src/Data/IndexEngine.o src/Core/Session.o src/Core/Utils.o src/Algorithms/Statistics.o
+LINKOBJ  = src/UI/ConsoleApp.o src/FileSystem/CSVWriter.o src/FileSystem/ProjectFile.o src/FileSystem/ReportGenerator.o src/Data/CSVReader.o src/Data/DataCleaner.o src/Data/Dataset.o src/Data/DataValidator.o src/Data/IndexEngine.o src/Core/Session.o src/Core/Utils.o src/Algorithms/Statistics.o
+LIBS     = -L"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib" -L"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/lib" -static-libgcc
+INCS     = -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include"
+CXXINCS  = -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include/c++"
+BIN      = Project2.exe
+CXXFLAGS = $(CXXINCS) -std=c++17
+CFLAGS   = $(INCS) 
+DEL      = C:\Program Files (x86)\Embarcadero\Dev-Cpp\devcpp.exe INTERNAL_DEL
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${DEL} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+src/UI/ConsoleApp.o: src/UI/ConsoleApp.cpp
+	$(CPP) -c src/UI/ConsoleApp.cpp -o src/UI/ConsoleApp.o $(CXXFLAGS)
+
+src/FileSystem/CSVWriter.o: src/FileSystem/CSVWriter.cpp
+	$(CPP) -c src/FileSystem/CSVWriter.cpp -o src/FileSystem/CSVWriter.o $(CXXFLAGS)
+
+src/FileSystem/ProjectFile.o: src/FileSystem/ProjectFile.cpp
+	$(CPP) -c src/FileSystem/ProjectFile.cpp -o src/FileSystem/ProjectFile.o $(CXXFLAGS)
+
+src/FileSystem/ReportGenerator.o: src/FileSystem/ReportGenerator.cpp
+	$(CPP) -c src/FileSystem/ReportGenerator.cpp -o src/FileSystem/ReportGenerator.o $(CXXFLAGS)
+
+src/Data/CSVReader.o: src/Data/CSVReader.cpp
+	$(CPP) -c src/Data/CSVReader.cpp -o src/Data/CSVReader.o $(CXXFLAGS)
+
+src/Data/DataCleaner.o: src/Data/DataCleaner.cpp
+	$(CPP) -c src/Data/DataCleaner.cpp -o src/Data/DataCleaner.o $(CXXFLAGS)
+
+src/Data/Dataset.o: src/Data/Dataset.cpp
+	$(CPP) -c src/Data/Dataset.cpp -o src/Data/Dataset.o $(CXXFLAGS)
+
+src/Data/DataValidator.o: src/Data/DataValidator.cpp
+	$(CPP) -c src/Data/DataValidator.cpp -o src/Data/DataValidator.o $(CXXFLAGS)
+
+src/Data/IndexEngine.o: src/Data/IndexEngine.cpp
+	$(CPP) -c src/Data/IndexEngine.cpp -o src/Data/IndexEngine.o $(CXXFLAGS)
+
+src/Core/Session.o: src/Core/Session.cpp
+	$(CPP) -c src/Core/Session.cpp -o src/Core/Session.o $(CXXFLAGS)
+
+src/Core/Utils.o: src/Core/Utils.cpp
+	$(CPP) -c src/Core/Utils.cpp -o src/Core/Utils.o $(CXXFLAGS)
+
+src/Algorithms/Statistics.o: src/Algorithms/Statistics.cpp
+	$(CPP) -c src/Algorithms/Statistics.cpp -o src/Algorithms/Statistics.o $(CXXFLAGS)
