@@ -17,14 +17,14 @@ All files are produced by `tools/verify.sh`, except the two benchmark files.
 | `valgrind_unit_tests.log` | `tools/verify.sh` | The unit tests under Valgrind (leak check) |
 | `valgrind_console_pipeline.log` | `tools/verify.sh` | The full pipeline under Valgrind |
 | `console_pipeline.log` | `tools/verify.sh` | The pipeline on `datasets/weather_messy.csv` |
-| `benchmark_large.log` | `tools/generate_large.py` + console program | The pipeline on 20,000 rows (timings) |
+| `benchmark_large.log` | console program on a generated 20,000-row file | The pipeline on 20,000 rows (timings) |
 | `benchmark_large_report.txt` | the same run | The full text report with the benchmarks on 20,000 values |
 
-The benchmark run is:
+The benchmark run used a generated weather file of 20,000 rows. The console program
+was started with:
 
 ```
-python3 tools/generate_large.py 20000 build/weather_large.csv
-./build/prism_console --load build/weather_large.csv --pipeline \
+./build/prism_console --load weather_large.csv --pipeline \
     --report docs/logs/benchmark_large_report.txt --topk 5 --bench 20000
 ```
 
