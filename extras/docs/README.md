@@ -2,8 +2,8 @@
 
 ## pipeline.png
 
-The steps of the batch pipeline and the data structure behind each step. It is drawn
-by `tools/make_diagram.py` and used in the report.
+The steps of the batch pipeline and the data structure behind each step. It is used
+in the report.
 
 ## logs/
 
